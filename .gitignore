@@ -1,0 +1,20 @@
+# Compiled Java class files
+*.class
+
+# Build output
+target/
+build/
+out/
+.gradle/
+
+# IDE folders & files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS junk files
+.DS_Store
+Thumbs.db

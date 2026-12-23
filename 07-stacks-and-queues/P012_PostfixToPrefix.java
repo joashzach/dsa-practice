@@ -20,11 +20,11 @@ import java.util.Stack;
 
 class P012_PostfixToPrefix {
 
-    public String postToPre(String postfix) {
+    public String postToPre(String s) {
         Stack<String> st = new Stack<>();
 
-        for (int i = 0; i < postfix.length(); i++) {
-            char ch = postfix.charAt(i);
+        for (int i = 0; i < s.length(); i++) {
+            char ch = s.charAt(i);
 
             if (Character.isLetterOrDigit(ch)) {
                 st.push(String.valueOf(ch));

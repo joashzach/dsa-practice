@@ -1,6 +1,7 @@
 /*
  * Problem: Infix to Prefix Conversion
  * Topic: Stack, Expression Conversion
+ * Problem Link: https://takeuforward.org/practice/dsa/infix-to-prefix-conversion
  *
  * Steps:
  * 1. Reverse the infix expression.
@@ -30,7 +31,7 @@
 
 import java.util.Stack;
 
-class P010_InfixToPrefix {
+class P014_InfixToPrefix {
 
     public int priority(char ch) {
         if (ch == '^') return 3;
